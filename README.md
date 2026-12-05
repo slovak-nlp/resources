@@ -306,6 +306,14 @@ Reference: Garabík, R., & Gajdošová, K. (2013). Czech-Slovak Parallel Corpus.
 
 Reference: Garabík, R., & Gajdošová, K. (2013). English-Slovak Parallel Corpus. LINDAT/CLARIAH-CZ digital library at the Institute of Formal and Applied Linguistics (ÚFAL), Faculty of Mathematics and Physics, Charles University. Available at: http://hdl.handle.net/11858/00-097C-0000-0006-AAE0-A
 
+#### [NTREX-128](https://github.com/MicrosoftTranslator/NTREX)
+
+- Machine translation evaluation corpus based on the WMT 2019 English news test set
+- 1,997 sentences across 123 documents, with human translations into 128 target languages, including [Slovak](https://github.com/MicrosoftTranslator/NTREX/blob/main/NTREX-128/newstest2019-ref.slk.txt)
+- Released under CC BY-SA 4.0
+
+Reference: Federmann, C., Kocmi, T., & Xin, Y. (2022). NTREX-128 – News Test References for MT Evaluation of 128 Languages. In Proceedings of the First Workshop on Scaling Up Multilingual Evaluation, pp. 21–24. doi: [10.18653/v1/2022.sumeval-1.4](https://doi.org/10.18653/v1/2022.sumeval-1.4)
+
 #### [English-Slovak parallel corpus of texts from The Ministry of Justice of the Slovak Republic](https://hdl.handle.net/21.11129/0000-000D-F908-2)
 
 - Dataset of various English-Slovak legal texts within agenda of the Ministry
@@ -557,6 +565,15 @@ Reference: Based on Tjong Kim Sang, E. F., & De Meulder, F. (2003). "Introductio
 
 Reference: Based on Ševčíková, M., Žabokrtský, Z., & Krůza, O. (2007). "Named Entities in Czech: Annotating Data and Developing NE Tagger," In Text, Speech and Dialogue, pp. 188-195. Springer.
 
+
+### Relation Extraction
+
+#### [Multi-CrossRE](https://github.com/mainlp/CrossRE/tree/main/multi-crossre_data)
+
+- Multilingual extension of the [English CrossRE benchmark](https://github.com/mainlp/CrossRE), with machine translations into 26 languages, including Slovak
+- Entity and relation annotations across six domains: artificial intelligence, literature, music, news, politics, and natural science
+
+Reference: Bassignana, E., Ginter, F., Pyysalo, S., van der Goot, R., & Plank, B. (2023). Multi-CrossRE: A Multi-Lingual Multi-Domain Dataset for Relation Extraction. In Proceedings of the 24th Nordic Conference on Computational Linguistics (NoDaLiDa), pp. 80–85. https://aclanthology.org/2023.nodalida-1.9/
 
 ### Spelling
 
