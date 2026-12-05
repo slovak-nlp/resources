@@ -391,6 +391,12 @@ Reference: Mikulová, M., Cinková, S., & Mírovský, J. (2018). Artificial Tree
 
 ### Parallel
 
+#### [ACoLi Corpora](https://github.com/acoli-repo/acoli-corpora)
+
+- Corpus collection maintained by the Applied Computational Linguistics group at the University of Augsburg
+- The Biblical collection includes a [verse-aligned Slovak Bible](https://github.com/acoli-repo/acoli-corpora/tree/master/biblical/data/indoeuropean-other/slavic/slk_slovak) in CES/XML format
+- The [Teddy corpus](https://github.com/acoli-repo/acoli-corpora/tree/master/teddy) includes Slovak TED Talk subtitles in WebVTT format
+
 #### [ŠarišSet](https://huggingface.co/datasets/kiviki/SarisSet)
 
 - Corpus of the Šariš dialect
