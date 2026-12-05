@@ -28,11 +28,11 @@ Reference: Šuppa et al. (2025). [skLEP: A Slovak General Language Understanding
 - 14.1 billion words across more than 26.5 million documents.
 - sourced from 96 CommonCrawl snapshots, spanning the summer of 2013 to April 2024, and processed using datatrove,
 
-Reference: Penedo, G., et al. (2024). "The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale," arXiv preprint arXiv:2406.17557. https://arxiv.org/abs/2406.17557
+Reference: Penedo, G., et al. (2025). [FineWeb2: One Pipeline to Scale Them All — Adapting Pre-Training Data Processing to Every Language](https://arxiv.org/abs/2506.20920).
 
 #### [Multilingual C4](https://github.com/allenai/allennlp/discussions/5265)
 
-- Created for training [mT5 model](https://www.semanticscholar.org/paper/mT5%3A-A-Massively-Multilingual-Pre-trained-Xue-Constant/74276a37bfa50f90dfae37f767b2b67784bd402a).
+- Created for training [mT5](https://aclanthology.org/2021.naacl-main.41/).
 - Contains 67GB Slovak part.
 - Available in Tensorflow format and HuggingFace JSON format.
 - Can be downloaded from https://github.com/allenai/allennlp/discussions/5056 using git LFS.
@@ -57,7 +57,7 @@ Reference: Xue, L., et al. (2021). "mT5: A Massively Multilingual Pre-trained Te
 
 Reference: Jakubíček, M., Kilgarriff, A., Kovář, V., Rychlý, P., & Suchomel, V. (2013). "The TenTen Corpus Family," In 7th International Corpus Linguistics Conference CL 2013, pp. 125-127. https://www.sketchengine.eu/wp-content/uploads/The_TenTen_Corpus_2013.pdf
 
-#### [Oscar](https://oscar-corpus.com)
+#### [OSCAR](https://oscar-project.org/)
 
 * deduplicated
 * source: Common Crawl
@@ -88,16 +88,15 @@ Reference: BENKO, Vladimír. The Aranea Corpora Family: Ten+ Years of Processing
 * lemmatized, MSD tagged, syntactically parsed
 * 12B tokens
 
-#### [HC Corpora](http://corpora.epizy.com/corpora.html)
+#### HC Corpora
 
-* no annotattion
-* twitter part
+- Historical multilingual collection of unannotated texts, including Twitter posts
+- The original download page is unavailable. A [newspaper subset](https://www.kaggle.com/alvations/old-newspapers) is archived on Kaggle.
 
 
 #### [HPLT dataset(s)](https://hplt-project.org/datasets/v4.0)
 
-- 21B tokens, 116.85 GB for v3 corpus
-- [Statistics for the Slovak part](https://analytics.hplt-project.org/viewer/HPLT-v3-slk_Latn.yaml)
+- The [v3 release](https://hplt-project.org/datasets/v3.0) lists 40.21 billion tokens and 36.37 million documents for Slovak (`slk_Latn`)
 
 
 ### Speech
@@ -113,9 +112,9 @@ Reference: BENKO, Vladimír. The Aranea Corpora Family: Ten+ Years of Processing
 
 #### [SK QUAD](https://huggingface.co/datasets/TUKE-DeutscheTelekom/skquad)
 
-- Manually annotated clone of SQUAD 2.0
+- Manually annotated Slovak question-answering dataset in SQuAD 2.0 format
 - Contains "unanswerable questions"
-- 92k items
+- 91,165 examples in the linked release
 
 Reference: D. Hládek, J. Staš, J. Juhár and T. Koctúr, "Slovak Dataset for Multilingual Question Answering," in IEEE Access, vol. 11, pp. 32869-32881, 2023, doi: [10.1109/ACCESS.2023.3262308](https://doi.org/10.1109/ACCESS.2023.3262308)
 
@@ -124,19 +123,19 @@ Reference: D. Hládek, J. Staš, J. Juhár and T. Koctúr, "Slovak Dataset for M
 - The dataset contains 1334 questions from the official financial advisor certification
 - Each question has 5 possible answers, exactly one is correct
 
-Reference: Hládek D, Kristián S, Ján S, Zuzana S, Matúš P. Financial Question-answering Dataset for Slovak Language Model Evaluation. Jazykovedný Časopis. 2025;76(1):247-57.
+Reference: Hládek, D., Sopkovič, K., Staš, J., Sokolová, Z., & Pleva, M. (2025). [Financial Question-answering Dataset for Slovak Language Model Evaluation](https://journals.savba.sk/index.php/jc/article/view/6136). Jazykovedný časopis, 76(1), 247–257.
 
 #### [Exam Slovak MathBio](https://huggingface.co/datasets/dokato/exam-slovak-mathbio)
 
 - Part of [INCLUDE](https://arxiv.org/abs/2411.19799)
-- 131 manually created math questions. One choice of 4 is correct
+- 131 multiple-choice mathematics and biology questions from Slovak university entrance exams
 
 Reference: Koto, F. et al., "INCLUDE: Evaluating Multilingual Language Understanding with Regional Knowledge," arXiv preprint arXiv:2411.19799, 2024
 
 #### [Slovak SQUAD](https://huggingface.co/datasets/TUKE-DeutscheTelekom/squad-sk)
 
 - Machine translation of SQUAD 2.0 Database
-- 140k annotated items
+- 135,968 examples in the linked release
 
 Reference: Based on Rajpurkar, P., Jia, R., & Liang, P., "Know What You Don't Know: Unanswerable Questions for SQuAD," in Proceedings of ACL, 2018
 
@@ -146,7 +145,7 @@ Reference: Based on Rajpurkar, P., Jia, R., & Liang, P., "Know What You Don't Kn
 - Machine-translated using DeepL service
 - 70k questions and answers
 
-Reference: J. Drchal, H. Ullrich, T. Mlynář, and V. Moravec, "Pipeline and Dataset Generation for Automated Fact-checking in Almost Any Language," Neural Computing and Applications, vol. 36, pp. 19347–19366, 2024, doi: [10.1007/s00521-024-10113-5](https://doi.org/10.1007/s00521-024-10113-5)
+Reference: J. Drchal, H. Ullrich, T. Mlynář, and V. Moravec, "Pipeline and Dataset Generation for Automated Fact-checking in Almost Any Language," Neural Computing and Applications, vol. 36, pp. 19023–19054, 2024, doi: [10.1007/s00521-024-10113-5](https://doi.org/10.1007/s00521-024-10113-5)
 
 #### [Slovak BoolQ](https://huggingface.co/datasets/crabz/boolq_sk)
 
@@ -159,12 +158,12 @@ Reference: Based on C. Clark, K. Lee, M.-W. Chang, T. Kwiatkowski, M. Collins, a
 
 #### [MQA](https://huggingface.co/datasets/clips/mqa)
 
-- 785K question-answer pairs for the Slovak language
-- Each example consists of the question and corresponding answer
+- 785,101 FAQ and 4,615 community QA entries for Slovak, as reported by the dataset card
+- Each entry contains a question and one or more answers
 - Data are parsed from [Common Crawl](https://commoncrawl.org/)
 - Questions are divided into: frequently asked questions (FAQ) and Community Question Answering (CQA)
 
-Reference: F. Segonne, V. Caucheteux, and M. Seddah, "MQA: Answering the Question via Robustness Modeling in Multilingual Question Answering," in Proceedings of EMNLP, 2023
+Reference: De Bruyn, M., Lotfi, E., Buhmann, J., & Daelemans, W. (2021). [MFAQ: a Multilingual FAQ Dataset](https://aclanthology.org/2021.mrqa-1.1/).
 
 #### [WebFAQ](https://huggingface.co/datasets/PaDaS-Lab/webfaq)
 
@@ -172,7 +171,7 @@ Reference: F. Segonne, V. Caucheteux, and M. Seddah, "MQA: Answering the Questio
 - Data obtained from FAQ pages gathered from [Common Crawl](https://commoncrawl.org/)
 - Data also contains metadata, such as topic, question type
 
-Reference: S. Longpre, Y. Lu, and J. Daiber, "MKQA: A Linguistically Diverse Benchmark for Multilingual Open Domain Question Answering," Transactions of the ACL, vol. 9, pp. 1389–1406, 2021
+Reference: Dinzinger, M., Caspari, L., Ghosh Dastidar, K., Mitrović, J., & Granitzer, M. (2025). [WebFAQ: A Multilingual Collection of Natural Q&A Datasets for Dense Retrieval](https://arxiv.org/abs/2502.20936).
 
 #### [Okapi MMLU](https://huggingface.co/datasets/jon-tow/okapi_mmlu)
 
@@ -401,10 +400,10 @@ Reference: Mikulová, M., Cinková, S., & Mírovský, J. (2018). Artificial Tree
 Reference: Ondrejová, V., & Šuppa, M. (2024). ŠarišSet: A Parallel Corpus for the Šariš Dialect. Available at: https://huggingface.co/datasets/kiviki/SarisSet
 
 
-#### [OpenSubtitles](https://opus.nlpl.eu/OpenSubtitles-v2018.php)
+#### [OpenSubtitles](https://opus.nlpl.eu/datasets/OpenSubtitles)
 
-- 62 languages, 1,782 bitexts
-- Slovak part contains 100 million tokens
+- Multilingual parallel corpus of film and television subtitles, including Slovak
+- [OpenSubtitles v2018 mirror](https://huggingface.co/datasets/alamios/OpenSubtitles-v2018)
 
 Reference: Lison, P., & Tiedemann, J. (2016). OpenSubtitles2016: Extracting Large Parallel Corpora from Movie and TV Subtitles. In Proceedings of the 10th International Conference on Language Resources and Evaluation (LREC 2016), pp. 923-929.
 
@@ -456,10 +455,10 @@ Reference: ELRC Consortium. English-Slovak parallel corpus of texts from The Min
 
 Reference: ELRC Consortium. English-Slovak parallel corpus of texts from The Ministry of Culture of the Slovak Republic. Available at: https://data.europa.eu/data/datasets/elrc_329
 
-#### [MultiHPLT v3](https://opus.nlpl.eu/MultiHPLT/corpus/version/MultiHPLT)
+#### [MultiHPLT v3](https://opus.nlpl.eu/datasets/MultiHPLT)
 
-- The Slovak part has: 32,237,055 segments, 704M tokens, 3.45 GB characters
-- [Statistics of the Slovak part](https://analytics.hplt-project.org/viewer/HPLT-v3-eng_Latn-slk_Latn.yaml)
+- Multiway parallel web corpus built by aligning HPLT bitexts through English
+- See the [HPLT data release report](https://hplt-project.org/HPLT_D3_2_Clean_and_filtered_data_sets_augmented_with_metadata.pdf) for parallel corpus coverage and methodology
 
 #### [Paracrawl](https://www.paracrawl.eu/)
 
@@ -497,11 +496,8 @@ Reference: Šuppa et al. (2026). [SkMTEB](https://aclanthology.org/2026.acl-long
 #### [SentiSK](https://huggingface.co/datasets/TUKE-KEMT/senti-sk)
 
 - Corpus of sentiment in Slovak social media.
-- The dataset contains 34 006 manually annotated comments from the social media platform Facebook.
-- Specifically, it includes:
-    * 20 668 comments labeled as "negative"
-    * 9 581 comments labeled as "neutral"
-    * 3 779 comments labeled as "positive"
+- Manually annotated Slovak Facebook comments with negative, neutral, and positive labels
+- The dataset card describes 34,006 collected comments. The linked Hugging Face release lists 23,825 rows.
 - Author: Zuzana Sokolová
 
 Reference: Zuzana, Sokolová, Harahus Maroš, Daniel Hládek, and Staš Ján. "Annotated Slovak Datasets for Toxicity, Hate Speech, and Sentiment Analysis." Jazykovedny Casopis 76, no. 1 (2025): 279-289.
@@ -536,9 +532,10 @@ Reference: Samuel Pecar, Marian Simko, and Maria Bielikova. 2019. [Improving Sen
 
 Reference: Mozetič, I., Grčar, M., & Smailović, J. (2016). Twitter sentiment for 15 European languages. Slovenian language resource repository CLARIN.SI. Available at: http://hdl.handle.net/11356/1054
 
-#### [SentiGrade](https://sentigrade.fiit.stuba.sk/data)
+#### SentiGrade
 
-- Dataset contains totally 1 588 comments in Slovak language from various Facebook pages. The texts are annotated by 5 categories.
+- 1,588 Slovak Facebook comments annotated across five categories
+- The original FIIT STU download page is unavailable.
 
 
 #### [STS2-sk](https://github.com/kinit-sk/slovakbert-auxiliary/tree/main/sentiment_reviews)
@@ -548,7 +545,7 @@ Reference: Mozetič, I., Grčar, M., & Smailović, J. (2016). Twitter sentiment 
 - Source: [Slovakbert auxiliary repository](https://github.com/kinit-sk/slovakbert-auxiliary/tree/main/sentiment_reviews) by Matúš Pikuliak, Štefan Grivalský, Martin Konôpka, Miroslav Blšták, Martin Tamajka, Viktor Bachratý, Marián Šimko, Pavol Balážik, Michal Trnka, and Filip Uhlárik, 2021
 - Referenced from this [report](https://huggingface.co/ApoTro/slovak-t5-small/resolve/main/SlovakT5_report.pdf) by J. Agarský.
 
-Reference: Pikuliak, M., Grivalský, Š., Konôpka, M., Blšták, M., Tamajka, M., Bachratý, V., Šimko, M., Balážik, P., Trnka, M., & Uhlárik, F. (2021). SlovakBERT: Slovak Masked Language Model. In Findings of ACL-IJCNLP 2021, pp. 3668-3676. doi: [10.18653/v1/2021.findings-acl.324](https://doi.org/10.18653/v1/2021.findings-acl.324)
+Reference: Pikuliak, M., et al. (2022). [SlovakBERT: Slovak Masked Language Model](https://aclanthology.org/2022.findings-emnlp.530/). Findings of EMNLP 2022.
 
 #### [sk csfd movie reviews](https://huggingface.co/datasets/fewshot-goes-multilingual/sk_csfd-movie-reviews)
 
@@ -569,9 +566,7 @@ Reference: van der Goot, R., et al. (2021). From Masked Language Modeling to Tra
 #### [ToxicSK](https://huggingface.co/datasets/TUKE-KEMT/toxic-sk)
 
 - Corpus of toxic speech in social networks
-- The dataset contains 8 840 manually annotated comments from Facebook. Specifically, it includes:
-    * 4 420 comments labeled as "toxic" (value 1)
-    * 4 420 comments labeled as "non-toxic" (value 0)
+- The linked release contains 8,809 manually annotated Facebook comments with binary toxicity labels.
 - Author: Zuzana Sokolová
 
 Reference: Zuzana, Sokolová, Harahus Maroš, Daniel Hládek, and Staš Ján. "Annotated Slovak Datasets for Toxicity, Hate Speech, and Sentiment Analysis." Jazykovedny Casopis 76, no. 1 (2025): 279-289.
@@ -627,7 +622,7 @@ Reference: Šuppa et al. (2026). [sk-bench](https://aclanthology.org/2026.emnlp-
 - Machine translation of the [Stanford Alpaca](https://github.com/tatsu-lab/stanford_alpaca)
 - 40k annotations
 
-#### [AYA Collection](https://huggingface.co/datasets/CohereForAI/aya_collection_language_split)
+#### [AYA Collection](https://huggingface.co/datasets/CohereLabs/aya_collection_language_split)
 
 - 4.2 M records for the Slovak language
 - Machine tanslated using the NLLB 3.3B model
@@ -664,20 +659,20 @@ Reference: Zhou, W., et al. "Universal NER: A Gold-Standard Multilingual Named E
 
 #### [WikiGold](https://huggingface.co/datasets/NaiveNeuron/wikigoldsk)
 
-- 10k manually annotated items from Wikipedia
+- More than 10,000 manually annotated named entities from Slovak Wikipedia
 - Repository: https://github.com/NaiveNeuron/WikiGoldSK
 
-Reference: Pikuliak, M., et al. "WikiGoldSK: Annotated Dataset, Baselines and Few-Shot Learning Experiments for Slovak Named Entity Recognition," arXiv preprint arXiv:2304.04026, 2023. https://arxiv.org/abs/2304.04026
+Reference: Šuba, D., Šuppa, M., Kubík, J., Hamerlik, E., & Takáč, M. (2023). [WikiGoldSK: Annotated Dataset, Baselines and Few-Shot Learning Experiments for Slovak Named Entity Recognition](https://arxiv.org/abs/2304.04026).
 
-#### [DaMuEL](https://lindat.mff.cuni.cz/repository/xmlui/handle/11234/1-5047)
+#### [DaMuEL](https://b2find.eudat.eu/dataset/68113207-3ac4-5d3f-9bc6-16e571879b23)
 
 - A Large Multilingual Dataset for Entity Linking
 - Slovak part has 41.0M tokens and 1366.4k entities
 - named entity types (PER, ORG, LOC, EVENT, BRAND, WORK_OF_ART, MANUFACTURED)
 
-Reference: Kocián, M., & Bojar, O. (2023). "DaMuEL: A Large Multilingual Dataset for Entity Linking," In Proceedings of LREC-COLING 2024. https://aclanthology.org/2024.lrec-main.562/
+Reference: Kubeša, D., & Straka, M. (2023). [DaMuEL: A Large Multilingual Dataset for Entity Linking](https://arxiv.org/abs/2306.09288).
 
-#### [Polyglot NER](https://huggingface.co/datasets/polyglot_ner)
+#### [Polyglot NER](https://huggingface.co/datasets/rmyeid/polyglot_ner)
 
 - automatically annotated Wikipedia for Named Entities
 - massively multilingual
@@ -754,8 +749,8 @@ Reference: Šuppa, M., & Adamec, J. (2020). [A Summarization Dataset of Slovak N
 
 #### [Slovak Gigaword](https://huggingface.co/datasets/Plasmoxy/gigatrue-slovak)
 
-- Synthetic [Gigaword](https://huggingface.co/datasets/Harvard/gigaword) dataset translated to Slovak using [SeamlessM4T-v2](https://huggingface.co/docs/transformers/en/model_doc/seamless_m4t_v2).
-- 3.78 million summaries
+- Synthetic [Gigaword](https://www.tensorflow.org/datasets/catalog/gigaword) dataset translated to Slovak using [SeamlessM4T-v2](https://huggingface.co/docs/transformers/en/model_doc/seamless_m4t_v2).
+- 3,974,454 examples across all splits
 - Same as https://huggingface.co/datasets/Plasmoxy/gigatrue but translated to Slovak.
 
 Reference: Based on Napoles, C., Gormley, M., & Van Durme, B. (2012). "Annotated Gigaword," In Proceedings of the Joint Workshop on Automatic Knowledge Base Construction and Web-scale Knowledge Extraction (AKBC-WEKEX), pp. 95-100. https://aclanthology.org/W12-3018/
@@ -765,11 +760,7 @@ Reference: Based on Napoles, C., Gormley, M., & Van Durme, B. (2012). "Annotated
 - 1788 record for the Slovak language
 - Dataset created from European laws - EurLex
 
-Reference: Dannenhauer, J., et al. (2023). "FMI Summarization: A Multilingual Legal Summarization Dataset," arXiv preprint. Dataset available at https://huggingface.co/datasets/FMISummarization/FMI_Summarization
-
-### [SlovKE](https://huggingface.co/datasets/NaiveNeuron/SlovKE)
-
-- 318k abstracts of concluding theses
+Reference: Zmiycharov, V., Tsonkov, T., & Koychev, I. (2024). [EurLexSummarization](https://aclanthology.org/2024.clib-1.22/). CLIB 2024.
 
 ### Natural Language Inference
 
@@ -793,7 +784,7 @@ Reference: Šuppa et al. (2026). [SkMTEB](https://aclanthology.org/2026.acl-long
 - 1K samples with 7 categories (science, geography, entertainment, politics, health, travel, sports)
 - Data obtained from the FLORES-200
 
-Reference: Adelani, D. I., et al. (2024). "SIB-200: A Simple, Inclusive, and Big Evaluation Dataset for Topic Classification in 200+ Languages and Dialects," In Proceedings of EMNLP 2024. https://arxiv.org/abs/2309.07445
+Reference: Adelani, D. I., et al. (2024). [SIB-200: A Simple, Inclusive, and Big Evaluation Dataset for Topic Classification in 200+ Languages and Dialects](https://aclanthology.org/2024.eacl-long.14/). EACL 2024.
 
 #### [Pravda.sk URL-based Clustering Dataset](https://huggingface.co/datasets/NaiveNeuron/pravda-sk-url-clustering)
 
@@ -812,11 +803,13 @@ Reference: Šuppa et al. (2026). [SkMTEB](https://aclanthology.org/2026.acl-long
 
 Reference: Šuppa et al. (2026). [SkMTEB](https://aclanthology.org/2026.acl-long.2114/).
 
+### Keyphrase Extraction
+
 #### [SlovKE](https://huggingface.co/datasets/NaiveNeuron/SlovKE)
 
 - 227,432 Slovak scientific abstracts with author-assigned keyphrases scraped from the Slovak Central Register of Theses
 - Benchmarked with unsupervised baselines (YAKE, TextRank, KeyBERT with SlovakBERT) and KeyLLM (GPT-3.5-turbo)
-- Evaluation code available at https://github.com/NaiveNeuron/SlovKE
+- The evaluation code repository cited in the paper is currently unavailable.
 
-Reference: Šuppa, M., et al. (2026). "Keyphrase Extraction for Slovak: A Large-Scale Dataset and Benchmarking Study," In Proceedings of LREC 2026. https://arxiv.org/abs/2603.15523
+Reference: Števaňák, D., & Šuppa, M. (2026). [SlovKE: A Large-Scale Dataset and LLM Evaluation for Slovak Keyphrase Extraction](https://arxiv.org/abs/2603.15523).
 
