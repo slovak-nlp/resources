@@ -11,6 +11,14 @@ A curated list of resources for the processing of Slovak language.
 
 ## Corpora, datasets, vocabularies
 
+### Benchmarks
+
+#### [skLEP](https://huggingface.co/datasets/slovak-nlp/sklep)
+
+- Slovak natural language understanding benchmark with nine tasks spanning token-level, sentence-pair, and document-level evaluation
+- SkMTEB uses the semantic textual similarity (`sts`) and recognizing textual entailment (`rte`) subsets
+
+Reference: Šuppa et al. (2025). [skLEP: A Slovak General Language Understanding Benchmark](https://aclanthology.org/2025.findings-acl.1371/).
 
 ### Web
 
@@ -169,6 +177,7 @@ Reference: S. Longpre, Y. Lu, and J. Daiber, "MKQA: A Linguistically Diverse Ben
 #### [Okapi MMLU](https://huggingface.co/datasets/jon-tow/okapi_mmlu)
 
 - Translated version of the [MMLU](https://huggingface.co/datasets/cais/mmlu) dataset across 30 languages, including Slovak
+- sk-bench uses the [LightEval release](https://huggingface.co/datasets/lighteval/okapi_mmlu)
 
 Reference: Based on D. Hendrycks, C. Burns, S. Basart, A. Zou, M. Mazeika, D. Song, and J. Steinhardt, "Measuring Massive Multitask Language Understanding," in Proceedings of ICLR, 2021
 
@@ -193,6 +202,101 @@ Reference: Based on P. Clark, I. Cowhey, O. Etzioni, T. Khot, A. Sabharwal, C. S
 
 Reference: Based on S. Lin, J. Hilton, and O. Evans, "TruthfulQA: Measuring How Models Mimic Human Falsehoods," in Proceedings of ACL, 2022, pp. 3214–3252
 
+#### [e-testy.sk](https://huggingface.co/datasets/slovak-nlp/e-testy-sk)
+
+- 1,834 Slovak secondary-school questions from e-testy.sk, with single-choice, multiple-choice, and free-text formats
+- 27 questions have associated images
+
+Reference: Šuppa et al. (2026). [sk-bench](https://aclanthology.org/2026.emnlp-main.2639/).
+
+#### [Slovak School Exams Test (Preprocessed)](https://huggingface.co/datasets/slovak-nlp/slovak-school-exams-test-preprocessed)
+
+- 2,004 questions on Slovak language and literature from school-leaving, entrance, ninth-grade, and higher-education exams
+- Includes multiple-choice and open-ended questions. The preprocessed release removes letter prefixes from the answer options.
+
+Reference: Šuppa et al. (2026). [sk-bench](https://aclanthology.org/2026.emnlp-main.2639/).
+
+#### [Scio Tests (Slovak)](https://huggingface.co/datasets/slovak-nlp/scio-testy)
+
+- 2,714 multiple-choice questions from Slovak-language university admissions test booklets
+- Covers general academic aptitude, biology, mathematics, and chemistry
+
+Reference: Šuppa et al. (2026). [sk-bench](https://aclanthology.org/2026.emnlp-main.2639/).
+
+#### [Slovak Driving Test Dataset](https://huggingface.co/datasets/slovak-nlp/driving-test-dataset-slovak)
+
+- 1,412 multiple-choice questions from the official Slovak driving licence theory question bank
+- 344 questions include an image
+
+Reference: Šuppa et al. (2026). [sk-bench](https://aclanthology.org/2026.emnlp-main.2639/).
+
+#### [Slovak Trivia](https://huggingface.co/datasets/slovak-nlp/slovak_trivia)
+
+- 353 native Slovak trivia questions covering culture, geography, and general knowledge
+
+Reference: Šuppa et al. (2026). [sk-bench](https://aclanthology.org/2026.emnlp-main.2639/).
+
+#### [MultiWikiQA](https://huggingface.co/datasets/alexandrainst/multi-wiki-qa)
+
+- Multilingual extractive question-answering dataset with LLM-generated questions and answers based on Wikipedia articles
+- The Slovak portion contains 4,997 examples
+
+Reference: Smart, D. S. (2025). [MultiWikiQA: A Reading Comprehension Benchmark in 300+ Languages](https://arxiv.org/abs/2509.04111).
+
+#### [Belebele](https://huggingface.co/datasets/facebook/belebele)
+
+- Parallel multiple-choice reading comprehension benchmark based on FLORES-200 passages
+- 900 questions per language variant, including Slovak (`slk_Latn`)
+
+Reference: Bandarkar et al. (2024). [The Belebele Benchmark: a Parallel Reading Comprehension Dataset in 122 Language Variants](https://aclanthology.org/2024.acl-long.44/).
+
+#### [Okapi ARC Challenge](https://huggingface.co/datasets/jon-tow/okapi_arc_challenge)
+
+- Okapi machine translation of the ARC Challenge multiple-choice science questions, including a Slovak subset
+- The Slovak test split has 1,169 questions
+
+Reference: Šuppa et al. (2026). [sk-bench](https://aclanthology.org/2026.emnlp-main.2639/).
+
+#### [Global-MMLU-Lite](https://huggingface.co/datasets/CohereLabs/Global-MMLU-Lite)
+
+- Multilingual multiple-choice knowledge benchmark with human-translated or human-reviewed questions
+- The Slovak subset (`sk`) contains 400 questions, split evenly between culturally sensitive and culturally agnostic items
+
+#### [SlovakCOPA](https://huggingface.co/datasets/NaiveNeuron/SlovakCOPA)
+
+- 600 parallel English and standard Slovak examples for commonsense causal reasoning
+- Each item asks which of two alternatives is the more plausible cause or effect of a premise
+
+### Retrieval and Reranking
+
+#### [SK-QuAD Retrieval](https://huggingface.co/datasets/TUKE-KEMT/retrieval-skquad)
+
+- Slovak passage retrieval benchmark derived from [SK-QUAD](https://huggingface.co/datasets/TUKE-DeutscheTelekom/skquad)
+- Provides queries, candidate passages, and graded relevance judgments in BEIR format
+
+Reference: Šuppa et al. (2026). [SkMTEB](https://aclanthology.org/2026.acl-long.2114/).
+
+#### [SK-QuAD Reranking](https://huggingface.co/datasets/TUKE-KEMT/reranking-skquad)
+
+- Reranking benchmark derived from [SK-QUAD](https://huggingface.co/datasets/TUKE-DeutscheTelekom/skquad)
+- Each query has relevant and irrelevant candidate passages to rank
+
+Reference: Šuppa et al. (2026). [SkMTEB](https://aclanthology.org/2026.acl-long.2114/).
+
+#### [Dr.Max Pharmacy Reranking](https://huggingface.co/datasets/slovak-nlp/slovak-pharmacy-drmax-reranking)
+
+- Slovak reranking dataset based on questions and pharmacist answers from Dr.Max
+- Gated access under CC BY-NC-ND 4.0
+
+Reference: Šuppa et al. (2026). [SkMTEB](https://aclanthology.org/2026.acl-long.2114/).
+
+#### [MojaLekáreň Pharmacy Reranking](https://huggingface.co/datasets/slovak-nlp/slovak-pharmacy-mojalekaren-reranking)
+
+- Slovak reranking dataset based on questions and pharmacist answers from MojaLekáreň
+- Gated access under CC BY-NC-ND 4.0
+
+Reference: Šuppa et al. (2026). [SkMTEB](https://aclanthology.org/2026.acl-long.2114/).
+
 ### Vocabularies and WordNet
 
 #### [Slovak WordNet](https://korpus.sk/en/corpora-and-databases/databases/slovak-wordnet/)
@@ -208,7 +312,28 @@ Ondrej Dzurjuv, Ján Genči and Radovan Garabík: Generating Sets of Synonyms be
 
 - form, lemma, POS (Multext East)
 
+#### [Slovak Word Analogies](https://huggingface.co/datasets/slovak-nlp/word-analogies-sk)
+
+- Open-ended Slovak word analogy completion based on lexical relations from the Slovak Conceptual Dictionary
+- sk-bench evaluates 2,651 items from the dataset
+
+Reference: Šuppa et al. (2026). [sk-bench](https://aclanthology.org/2026.emnlp-main.2639/).
+
 ### Morpho-syntactic
+
+#### [SKJ1](https://huggingface.co/datasets/slovak-nlp/SKJ1)
+
+- 100 five-option multiple-choice questions on Slovak grammar correction
+- Prepared by Marek Dobeš and Peter Bednár
+
+Reference: Šuppa et al. (2026). [sk-bench](https://aclanthology.org/2026.emnlp-main.2639/).
+
+#### [Slohry](https://huggingface.co/datasets/slovak-nlp/slohry)
+
+- About 6,000 items across four Slovak inflectional morphology tasks, based on NLP4SK and Slovak National Corpus paradigms
+- Gated access under CC BY 4.0
+
+Reference: Šuppa et al. (2026). [sk-bench](https://aclanthology.org/2026.emnlp-main.2639/).
 
 #### [HamleDT](https://ufal.mff.cuni.cz/hamledt)
 
@@ -359,6 +484,14 @@ Reference: Schwenk, H., Chaudhary, V., Sun, S., Gong, H., & Guzmán, F. (2021). 
 - Sentence similarity dataset contains two sentences with a floating-point number between 0 and 5 as a target, where the highest number means higher similarity. The dataset contains train: 5 749, validation: 1 500 and test: 1 379 examples.
 - Referenced from this [report](https://huggingface.co/ApoTro/slovak-t5-small/resolve/main/SlovakT5_report.pdf) by J. Agarský.
 
+#### [Slovak STS Synthetic](https://huggingface.co/datasets/slovak-nlp/slovak-sts-synthetic)
+
+- Pairs SlovakSum sentences with GPT-5-generated counterparts on a similarity scale from 0 to 5
+- 4,926 training pairs and 298 test pairs scored by three annotators
+- Gated access under CC BY-NC 4.0
+
+Reference: Šuppa et al. (2026). [SkMTEB](https://aclanthology.org/2026.acl-long.2114/).
+
 ### Sentiment
 
 #### [SentiSK](https://huggingface.co/datasets/TUKE-KEMT/senti-sk)
@@ -421,6 +554,7 @@ Reference: Pikuliak, M., Grivalský, Š., Konôpka, M., Blšták, M., Tamajka, M
 
 - CSFD Movie Reviews
 - 25k items
+- sk-bench uses the [MTEB release](https://huggingface.co/datasets/mteb/slovak_movie_review_sentiment) for binary sentiment evaluation
 
 Reference: van der Goot, R., et al. (2021). From Masked Language Modeling to Translation: Non-English Auxiliary Tasks Improve Zero-shot Spoken Language Understanding. In Proceedings of NAACL-HLT 2021, pp. 2479-2497. doi: [10.18653/v1/2021.naacl-main.197](https://doi.org/10.18653/v1/2021.naacl-main.197)
 
@@ -480,6 +614,13 @@ Reference: Zuzana, Sokolová, Harahus Maroš, Daniel Hládek, and Staš Ján. "A
 
 
 ### Instructions
+
+#### [IFEval-SK](https://huggingface.co/datasets/slovak-nlp/ifeval-sk)
+
+- 537 prompts adapted from IFEval to evaluate instruction following in Slovak
+- Uses automatic checks adapted to Slovak for constraints such as output format, length, and keyword use
+
+Reference: Šuppa et al. (2026). [sk-bench](https://aclanthology.org/2026.emnlp-main.2639/).
 
 #### [SlovAlpaca](https://huggingface.co/datasets/blip-solutions/SlovAlpaca)
 
@@ -582,6 +723,12 @@ Reference: Bassignana, E., Ginter, F., Pyysalo, S., van der Goot, R., & Plank, B
 - Corpus of spelling errors created from edits in Wikipedia
 - spelling errors are sorted into 5 categories
 
+#### [CHIBY Classification](https://huggingface.co/datasets/slovak-nlp/chiby-classification)
+
+- Binary sentence correctness benchmark derived from CHIBY, covering spelling, diacritics, and capitalization
+- 3,432 labeled sentences from 1,716 reviewed pairs. Gated access under CC BY-SA 4.0.
+
+Reference: Šuppa et al. (2026). [sk-bench](https://aclanthology.org/2026.emnlp-main.2639/).
 
 ### Summarization
 
@@ -592,11 +739,18 @@ Reference: Bassignana, E., Ginter, F., Pyysalo, S., van der Goot, R., & Plank, B
 
 Reference: Aumiller, D., Choubey, P. K., & Gertz, M. (2022). "EUR-Lex-Sum: A Multi- and Cross-lingual Dataset for Long-form Summarization in the Legal Domain," In Proceedings of EMNLP 2022, pp. 7626-7639. https://aclanthology.org/2022.emnlp-main.519/
 
-#### [A Summarization Dataset of Slovak News Articles](https://huggingface.co/datasets/kiviki/SlovakSum)
+#### [SlovakSum](https://huggingface.co/datasets/NaiveNeuron/slovaksum)
 
-- 200k of news article summaries
+- Approximately 207,000 articles with headlines and short summaries from multiple Slovak news outlets
 
-Reference: Suppa, M., & Adamec, J. (2020). "A Summarization Dataset of Slovak News Articles," In Proceedings of the Twelfth Language Resources and Evaluation Conference (LREC 2020), pp. 6725–6730, Marseille, France. https://aclanthology.org/2020.lrec-1.830/
+Reference: Ondrejová, V., & Šuppa, M. (2024). [SlovakSum: A Large Scale Slovak Summarization Dataset](https://aclanthology.org/2024.lrec-main.1298/). LREC-COLING 2024, pp. 14916–14922.
+
+#### [SMESum](https://huggingface.co/datasets/NaiveNeuron/SMESum)
+
+- Reproduction of the 2020 SME news corpus with 80,003 articles
+- The headline and introduction together form the reference summary
+
+Reference: Šuppa, M., & Adamec, J. (2020). [A Summarization Dataset of Slovak News Articles](https://aclanthology.org/2020.lrec-1.830/). LREC 2020, pp. 6725–6730.
 
 #### [Slovak Gigaword](https://huggingface.co/datasets/Plasmoxy/gigatrue-slovak)
 
@@ -624,6 +778,13 @@ Reference: Dannenhauer, J., et al. (2023). "FMI Summarization: A Multilingual Le
 - 103K samples
 - Translated version of [ANLI](https://huggingface.co/datasets/facebook/anli) using the Google Translate
 
+#### [NLI-SK-annotated](https://huggingface.co/datasets/NaiveNeuron/NLI-SK-annotated)
+
+- 800 Slovak premise–hypothesis pairs with handwritten hypotheses and human labels
+- Gated access
+
+Reference: Šuppa et al. (2026). [SkMTEB](https://aclanthology.org/2026.acl-long.2114/).
+
 ### Topic Classification
 
 #### [Sib-200](https://huggingface.co/datasets/mteb/sib200)
@@ -637,6 +798,19 @@ Reference: Adelani, D. I., et al. (2024). "SIB-200: A Simple, Inclusive, and Big
 #### [Pravda.sk URL-based Clustering Dataset](https://huggingface.co/datasets/NaiveNeuron/pravda-sk-url-clustering)
 
 - This dataset contains 15,000 Slovak news articles categorized by their URL structure. Articles are organized into 50 categories across 11 subdomains, providing a hierarchical classification based on editorial decisions.
+
+#### [Pravda.sk Tag-based Clustering](https://huggingface.co/datasets/NaiveNeuron/pravda-sk-tag-clustering)
+
+- 15,000 Slovak news articles grouped into 50 thematic categories derived from article tags
+
+Reference: Šuppa et al. (2026). [SkMTEB](https://aclanthology.org/2026.acl-long.2114/).
+
+#### [SlovakSum URL-based Clustering](https://huggingface.co/datasets/mteb/SlovakSumURLClustering)
+
+- 10,871 SlovakSum news articles grouped into 12 editorial categories based on URL structure
+- MTEB release of the [kiviki/slovaksum-url-clustering dataset](https://huggingface.co/datasets/kiviki/slovaksum-url-clustering)
+
+Reference: Šuppa et al. (2026). [SkMTEB](https://aclanthology.org/2026.acl-long.2114/).
 
 #### [SlovKE](https://huggingface.co/datasets/NaiveNeuron/SlovKE)
 
