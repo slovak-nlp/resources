@@ -15,6 +15,7 @@
 
 #### [JÚĽŠ word embeddings](https://www.juls.savba.sk/data/semä/)
 
+* Web-based  Visualisation of Slovak word vectors
 * word form, POS+lemma, fasstext embeddings
 * source: JÚĽŠ + SNK (prim), also from older prim-* corpora
 * description: https://www.juls.savba.sk/semä.html
@@ -42,9 +43,9 @@
 
 - Language agnostic sentence embeddings.
 
-#### [E5](https://huggingface.co/intfloat/e5-large-v2)
+#### [Multilingual E5 Large](https://huggingface.co/intfloat/multilingual-e5-large)
 
- * Multilingual document embeddings, based on Sentence Transformers.
+- Multilingual text embeddings for retrieval and semantic similarity
 
 ### Transformers
 
@@ -53,7 +54,15 @@
 - is a Slovak language version of the Mistral-7B-v0.1 large language model with 7 billion parameters.
 - obtained by full parameter finetuning of the Mistral-7B-v0.1 large language model with the data from the Araneum Slovacum VII Maximum web corpus.
 
-### [Slovak T5 Base](https://huggingface.co/TUKE-KEMT/slovak-t5-base)
+#### [Qwen-14B-sk](https://www.juls.savba.sk/qwenSK_en.html)
+
+* Slovak language version of the Qwen3 large language model with 14 billion parameters.
+* obtained by full parameter finetuning of Qwen3-14B by data from:
+  * Araneum Slovacum VII Maximum corpus
+  * Slovník slovenského jazyka (Š. Peciar)
+  * Encyclopaedia Beliana
+
+#### [Slovak T5 Base](https://huggingface.co/TUKE-KEMT/slovak-t5-base)
 
 - Monolingual Slovak T5 model with 300 million parameters
 - Trained from scratch on large web corpus
@@ -75,6 +84,11 @@ Slovak T5 small, created by fine-tuning mT5 small.
 
 - VoxPopuli: A Large-Scale Multilingual Speech Corpus for Representation Learning, Semi-Supervised Learning and Interpretation
 - Facebook's Wav2Vec2 base model pretrained on the 10K unlabeled subset of VoxPopuli corpus and fine-tuned on the transcribed data in sk
+
+#### [Whisper large-v3 SK](https://huggingface.co/kinit/whisper-large-v3-sk)
+
+- OpenAI Whisper large-v3 fine-tuned for Slovak speech recognition by KInIT
+- license: Apache 2.0
 
 #### [m-BERT](https://github.com/google-research/bert/blob/master/multilingual.md)
 
@@ -98,15 +112,15 @@ Slovak T5 small, created by fine-tuning mT5 small.
 ### Translation models
 
 
-#### [Helsinki Opus NLP](https://opus.nlpl.eu/Opus-MT/)
+#### [OPUS-MT](https://github.com/Helsinki-NLP/Opus-MT)
 
 - Bidirectional translation models for Slovak for multiple languages
 - Also available for HF Transformers
 - Contains SentencePiece tokenization models
 - For [MarianNMT](https://marian-nmt.github.io/)
-- English, German, Finish, French, Swedich, 
+- Slovak models are available for multiple language pairs, including English–Slovak
 
-#### [NLLB - No Langauge Left Behind](https://github.com/gordicaleksa/Open-NLLB)
+#### [NLLB - No Language Left Behind](https://github.com/gordicaleksa/Open-NLLB)
 
 - Multilingual translation model for Fairseq
 - Provides also language detection models
@@ -118,8 +132,7 @@ Slovak T5 small, created by fine-tuning mT5 small.
 
 - Uses T5 architecture
 - https://arxiv.org/abs/2309.04662
-- Supports 400 languages, including Slovak
-- Previously used for Google Translate
+- Supports more than 400 languages, including Slovak
 
 
 #### [M2M 100](https://github.com/facebookresearch/fairseq/tree/main/examples/m2m_100)
@@ -128,12 +141,10 @@ Slovak T5 small, created by fine-tuning mT5 small.
 - Build for Fairseq
 - [HuggingFace Transformers model](https://huggingface.co/facebook/m2m100_418M)
  
-#### [Flores](https://github.com/pytorch/fairseq/tree/master/examples/flores101)
+#### [FLORES-101 translation baselines](https://github.com/facebookresearch/fairseq/tree/main/examples/flores101)
 
-- Flores101: Large-Scale Multilingual Machine Translation
-- Baseline pretrained models for small and large tracks of WMT 21 Large-Scale Multilingual Machine Translation competition.
-- Includes Slovak language
-- For fairseq
+- Fairseq translation baselines for the small and large tracks of WMT 2021
+- The associated [FLORES-101 dataset](https://github.com/facebookresearch/flores/blob/main/previous_releases/flores101/README.md) includes Slovak
 
 ### Tools and demos
 
@@ -141,12 +152,14 @@ Slovak T5 small, created by fine-tuning mT5 small.
 
 - models: CNEC 2.0 cs2sk, morphodita SNK
 - source: JÚĽŠ SAV, SNK
+- The demo presents a human verification page. The institute also provides [documentation and downloads](https://www.juls.savba.sk/ner_en.html).
 
 
 #### [Lemmatization, Morphological analysis, disambiguation (tagging), web demo](https://morphodita.juls.savba.sk/)
 
 * form, lemma, POS+MSD
 * source: JÚĽŠ SAV
+* The demo presents a human verification page. See the [service documentation](https://www.juls.savba.sk/MSD_en.html) for API usage.
 
 #### [Lemmatization, Morphological analysis, disambiguation (tagging), web API](https://www.juls.savba.sk/MSD_en.html)
 
@@ -157,7 +170,17 @@ Slovak T5 small, created by fine-tuning mT5 small.
 
 * form, lemma, POS+MSD
 * source: JÚĽŠ SAV
+* The demo presents a human verification page.
 
+#### [Lemmatization, Morphological analysis, disambiguation (tagging), docker image](https://hub.docker.com/r/julssav/sk_morpho)
+
+* form, lemma, POS+MSD
+* source: JÚĽŠ SAV
+
+#### [LALS](https://roboit.sk/lals.html)
+
+* Slovak lemmatization via an HTTP API, including inflected surnames.
+* Commercial software by RoboIT.
 
 #### [Slovak Hunspell](https://github.com/sk-spell/hunspell-sk)
 
@@ -182,12 +205,6 @@ Slovak T5 small, created by fine-tuning mT5 small.
 
 * tokenization, stemming
 
-#### [Slovak lexer](https://github.com/hladek/slovak-lexer)
-
-* tokenization, segmentation
-* implementation in C++
-* license: GPL v3.0
-
 #### [dl4dp](https://github.com/peterbednar/dl4dp)
 
 * UPOS, UD
@@ -202,40 +219,33 @@ Slovak T5 small, created by fine-tuning mT5 small.
 * implementation in C++, bindings in Java, Python, Perl, C#, command-line interface, web service interface
 * license: MPL v2.0
 
-#### [NLP4SK](http://arl6.library.sk/nlp4sk/)
+#### NLP4SK
 
 * tokenization, stemming, lemmatization, diacritic restoration, POS (SNK), NER
-* web service interface only
-* license: ?
+* The original web service is unreachable.
 
 #### [NLP Tools](https://github.com/Ardevop-sk/nlp-tools)
 
 * tokenization, segmentation, lemmatization, POS (OpenNLP, SNK), UD (CoreNLP), NER
-* web interface at http://nlp.bednarik.top/
+* The original hosted web interface is unreachable.
 * Swagger REST API
 * implementation in Java/DL4J
 * source codes available
 * license: GNU AGPLv3
 
-#### [Semä](https://www.juls.savba.sk/semä)
-
-* Web-based  Visualisation of Slovak word vectors
-
 #### [Simplemma](https://pypi.org/project/simplemma/)
 
-* Lemmatization for 25 languages
-* In Python
-* Slovak trained on UDP corpus
+* Python lemmatizer with Slovak support
+* The project reports Slovak evaluation results on Universal Dependencies Slovak SNK.
 
 ### Tokenizers
 
 #### [Slovak Subword Tokenizers](https://github.com/daviddrzik/Slovak_subword_tokenizers)
 
 - implementations of two tokenizers developed specifically for the Slovak language: pureBPE and SKMT
-- Držík, D., & Forgac, F. (2024). Slovak morphological tokenizer using the Byte-Pair Encoding algorithm. PeerJ Computer Science, 10, e2465. https://doi.org/10.7717/peerj-cs.2465
+- Držík, D., & Forgac, F. (2024). [Slovak morphological tokenizer using the Byte-Pair Encoding algorithm](https://pmc.ncbi.nlm.nih.gov/articles/PMC11622830/). PeerJ Computer Science, 10, e2465.
 
-#### [Slovak Lexe](https://github.com/hladek/slovak-lexer)
+#### [Slovak lexer](https://github.com/hladek/slovak-lexer)
 
-- Fast word-based tokenizers based on a state-machine.
-- Can recognize sentences and words.
-- Contains rules for abbreviations,adresses, dates, ordinal numbers.
+- C++ tokenizer and sentence segmenter with rules for abbreviations, addresses, dates, and ordinal numbers
+- GPL-3.0
