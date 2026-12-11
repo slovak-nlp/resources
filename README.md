@@ -1,13 +1,35 @@
 # Resources
 A curated list of resources for the processing of Slovak language.
 
- * [Models and tools](MODELS.md)
+## Table of contents
+
+- [Models and tools](MODELS.md)
+- [Pages](#pages)
+- [Corpora, datasets, vocabularies](#corpora-datasets-vocabularies)
+  - [Web](#web)
+  - [Question Answering](#question--answering)
+  - [Vocabularies and WordNet](#vocabularies-and-wordnet)
+  - [Morpho-syntactic](#morpho-syntactic)
+  - [Parallel](#parallel)
+  - [Semantic textual similarity](#semantic-textual-similarity)
+  - [Sentiment](#sentiment)
+  - [Hate Speech](#hate-speech)
+  - [Fact Checking](#fact-checking)
+  - [Biases](#biases)
+  - [Instructions](#instructions)
+  - [Named Entity Recognition](#named-entity-recognition)
+  - [Spelling](#spelling)
+  - [Summarization](#summarization)
+  - [Natural Language Inference](#natural-language-inference)
+  - [Topic Classification](#topic-classification)
 
 ## Pages
 
 * [Slovak resources](https://github.com/essential-data/nlp-sk-interesting-links) by Essential Data
 * [Slovak speech and language processing ](https://nlp.kemt.fei.tuke.sk) at KEMT FEI TUKE with tools, demos and language resources.
 * [Slovak National Corpus](https://korpus.sk/)
+* [Slovak AI Hub](https://slaih.sk)
+* [Slovak NLP on Hugging Face](https://huggingface.co/slovak-nlp)
 
 ## Corpora, datasets, vocabularies
 
@@ -570,9 +592,6 @@ Reference: Based on Napoles, C., Gormley, M., & Van Durme, B. (2012). "Annotated
 
 Reference: Dannenhauer, J., et al. (2023). "FMI Summarization: A Multilingual Legal Summarization Dataset," arXiv preprint. Dataset available at https://huggingface.co/datasets/FMISummarization/FMI_Summarization
 
-### [SlovKE](https://huggingface.co/datasets/NaiveNeuron/SlovKE)
-
-- 318k abstracts of concluding theses
 
 ### Natural Language Inference
 
