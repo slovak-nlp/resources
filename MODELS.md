@@ -177,6 +177,11 @@ Slovak T5 small, created by fine-tuning mT5 small.
 * form, lemma, POS+MSD
 * source: JÚĽŠ SAV
 
+#### [LALS](https://roboit.sk/lals.html)
+
+* Slovak lemmatization via an HTTP API, including inflected surnames.
+* Commercial software by RoboIT.
+
 #### [Slovak Hunspell](https://github.com/sk-spell/hunspell-sk)
 
 - Spelling Dictionary
